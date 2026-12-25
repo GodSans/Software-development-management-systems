@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Initial Lab2 implementation in feature-a
+=======
+Alternative Lab2 setup created in feature-b branch
+>>>>>>> feature-b
